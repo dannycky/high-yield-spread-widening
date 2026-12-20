@@ -1,0 +1,4 @@
+# Python 3.12. Altair comes with Streamlit.
+streamlit==1.68.0
+pandas==3.1.2
+pyarrow==26.0.1

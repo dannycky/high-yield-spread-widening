@@ -1,0 +1,20 @@
+# Data not redistributed: rebuilt from the raw sources by match_panel.py and run.sh (see README)
+matched_panel.parquet
+openap_prior_month.parquet
+ml_test_rankings.parquet
+bond_reasons.parquet
+app/data/
+
+# Local files kept out of the repo
+CLAUDE.md
+ENHANCEMENT_PLAN.md
+HANDOFF.md
+
+# Python environment and caches
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store

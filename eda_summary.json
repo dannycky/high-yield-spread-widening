@@ -1,0 +1,149 @@
+{
+  "feature_count": 21,
+  "feature_counts_by_group": {
+    "Bond terms / rating": 7,
+    "Bond market": 6,
+    "Equity market": 2,
+    "Fundamentals": 6
+  },
+  "threshold_bp": 50,
+  "stage_totals": [
+    {
+      "Sample": "Labeled HY universe",
+      "Full rows": 309640,
+      "Test rows": 28996,
+      "Test events": 3420,
+      "Test retention": 1.0,
+      "Test event rate": 0.11794730307628638
+    },
+    {
+      "Sample": "Matched by stock ID + month",
+      "Full rows": 224561,
+      "Test rows": 23274,
+      "Test events": 2601,
+      "Test retention": 0.8026624361980963,
+      "Test event rate": 0.11175560711523588
+    },
+    {
+      "Sample": "Main: at least 4 of 6",
+      "Full rows": 191560,
+      "Test rows": 17124,
+      "Test events": 1932,
+      "Test retention": 0.5905642157538971,
+      "Test event rate": 0.11282410651716888
+    },
+    {
+      "Sample": "Robustness: all 6",
+      "Full rows": 86114,
+      "Test rows": 7314,
+      "Test events": 1039,
+      "Test retention": 0.25224168850875983,
+      "Test event rate": 0.14205633032540332
+    }
+  ],
+  "split_totals": [
+    {
+      "name": "train",
+      "Decision months": "2002-07 to 2016-11",
+      "Months": 173,
+      "Main rows": 128897,
+      "Main events": 23658,
+      "Complete rows": 57234,
+      "Complete events": 11585,
+      "Main event rate": 0.18354189779436295
+    },
+    {
+      "name": "validation",
+      "Decision months": "2017-01 to 2021-11",
+      "Months": 59,
+      "Main rows": 44109,
+      "Main events": 5791,
+      "Complete rows": 20978,
+      "Complete events": 2898,
+      "Main event rate": 0.13128839919290847
+    },
+    {
+      "name": "test",
+      "Decision months": "2022-01 to 2025-10",
+      "Months": 46,
+      "Main rows": 17124,
+      "Main events": 1932,
+      "Complete rows": 7314,
+      "Complete events": 1039,
+      "Main event rate": 0.11282410651716888
+    }
+  ],
+  "test_threshold_sensitivity": [
+    {
+      "Threshold (bp)": 25,
+      "Main events": 3835,
+      "Main rate": 0.223954683485167,
+      "Complete events": 1867,
+      "Complete rate": 0.2552638774952147
+    },
+    {
+      "Threshold (bp)": 50,
+      "Main events": 1932,
+      "Main rate": 0.11282410651716888,
+      "Complete events": 1039,
+      "Complete rate": 0.14205633032540332
+    },
+    {
+      "Threshold (bp)": 75,
+      "Main events": 1169,
+      "Main rate": 0.06826676010277972,
+      "Complete events": 647,
+      "Complete rate": 0.08846048673776319
+    },
+    {
+      "Threshold (bp)": 100,
+      "Main events": 792,
+      "Main rate": 0.046250875963559916,
+      "Complete events": 448,
+      "Complete rate": 0.06125239267158873
+    }
+  ],
+  "financial_coverage_pct": {
+    "All matched": {
+      "Cash": 70.1,
+      "roaq": 73.9,
+      "Leverage": 74.0,
+      "NetDebtPrice": 40.1,
+      "CBOperProf": 55.3,
+      "AssetGrowth": 93.9
+    },
+    "Main sample": {
+      "Cash": 95.3,
+      "roaq": 99.9,
+      "Leverage": 100.0,
+      "NetDebtPrice": 54.5,
+      "CBOperProf": 75.2,
+      "AssetGrowth": 100.0
+    }
+  },
+  "main_test_median_stock_ids": 110.0,
+  "main_test_monthly_event_rate_range": [
+    0.01694915254237288,
+    0.7726269315673289
+  ],
+  "main_test_positive_months": 46,
+  "complete_test_median_stock_ids": 47.5,
+  "april_2025_main": {
+    "rows": 338,
+    "events": 94,
+    "rate": 0.2781065088757396,
+    "stock_ids": 99
+  },
+  "april_2025_complete": {
+    "rows": 154,
+    "events": 65
+  },
+  "unavailable_labels": {
+    "candidate_bonds": 32537,
+    "unavailable_labels": 3541,
+    "unavailable_labels_before_final_month": 2873,
+    "exit_rows": 0,
+    "next_month_without_spread": 38
+  },
+  "model_trained": false
+}

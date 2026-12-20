@@ -1,0 +1,269 @@
+{
+  "model": "XGBoost | + Financials",
+  "parameters": {
+    "max_depth": 3,
+    "n_estimators": 120
+  },
+  "same_model_check": {
+    "largest_score_difference": 0.0,
+    "hits_at_10pct": 525,
+    "largest_additivity_gap_log_odds": 2.182852656851253e-06
+  },
+  "bond_months_explained": 17124,
+  "all_months_10pct": {
+    "bonds": 1690,
+    "widened": 525,
+    "share_with_three_reasons": 1.0,
+    "drivers": [
+      {
+        "input": "yield_to_maturity",
+        "label": "yield to maturity",
+        "not_widened": 656,
+        "widened": 323,
+        "share_not_widened": 0.5630901288,
+        "share_widened": 0.6152380952,
+        "total": 979
+      },
+      {
+        "input": "tmt",
+        "label": "years to maturity",
+        "not_widened": 488,
+        "widened": 218,
+        "share_not_widened": 0.4188841202,
+        "share_widened": 0.4152380952,
+        "total": 706
+      },
+      {
+        "input": "price_eom",
+        "label": "bond price",
+        "not_widened": 435,
+        "widened": 167,
+        "share_not_widened": 0.3733905579,
+        "share_widened": 0.3180952381,
+        "total": 602
+      },
+      {
+        "input": "ret_exc",
+        "label": "last month's return over T-bills",
+        "not_widened": 406,
+        "widened": 191,
+        "share_not_widened": 0.3484978541,
+        "share_widened": 0.3638095238,
+        "total": 597
+      },
+      {
+        "input": "ret_texc",
+        "label": "last month's return over matched Treasuries",
+        "not_widened": 397,
+        "widened": 193,
+        "share_not_widened": 0.3407725322,
+        "share_widened": 0.3676190476,
+        "total": 590
+      },
+      {
+        "input": "IdioVol3F",
+        "label": "stock's idiosyncratic volatility",
+        "not_widened": 374,
+        "widened": 180,
+        "share_not_widened": 0.3210300429,
+        "share_widened": 0.3428571429,
+        "total": 554
+      },
+      {
+        "input": "duration",
+        "label": "duration",
+        "not_widened": 272,
+        "widened": 81,
+        "share_not_widened": 0.2334763948,
+        "share_widened": 0.1542857143,
+        "total": 353
+      },
+      {
+        "input": "Mom12m",
+        "label": "stock's 12-month momentum",
+        "not_widened": 170,
+        "widened": 62,
+        "share_not_widened": 0.1459227468,
+        "share_widened": 0.1180952381,
+        "total": 232
+      },
+      {
+        "input": "yield_spread",
+        "label": "current spread",
+        "not_widened": 126,
+        "widened": 83,
+        "share_not_widened": 0.1081545064,
+        "share_widened": 0.1580952381,
+        "total": 209
+      },
+      {
+        "input": "convexity",
+        "label": "convexity",
+        "not_widened": 83,
+        "widened": 29,
+        "share_not_widened": 0.0712446352,
+        "share_widened": 0.0552380952,
+        "total": 112
+      },
+      {
+        "input": "NetDebtPrice",
+        "label": "net debt / market equity",
+        "not_widened": 61,
+        "widened": 45,
+        "share_not_widened": 0.052360515,
+        "share_widened": 0.0857142857,
+        "total": 106
+      },
+      {
+        "input": "Cash",
+        "label": "cash / assets",
+        "not_widened": 12,
+        "widened": 2,
+        "share_not_widened": 0.0103004292,
+        "share_widened": 0.0038095238,
+        "total": 14
+      },
+      {
+        "input": "Leverage",
+        "label": "liabilities / market equity",
+        "not_widened": 9,
+        "widened": 1,
+        "share_not_widened": 0.0077253219,
+        "share_widened": 0.0019047619,
+        "total": 10
+      },
+      {
+        "input": "AssetGrowth",
+        "label": "asset growth",
+        "not_widened": 3,
+        "widened": 0,
+        "share_not_widened": 0.0025751073,
+        "share_widened": 0.0,
+        "total": 3
+      },
+      {
+        "input": "bond_age_pct",
+        "label": "bond age (share of original life)",
+        "not_widened": 2,
+        "widened": 0,
+        "share_not_widened": 0.0017167382,
+        "share_widened": 0.0,
+        "total": 2
+      },
+      {
+        "input": "coupon",
+        "label": "coupon",
+        "not_widened": 1,
+        "widened": 0,
+        "share_not_widened": 0.0008583691,
+        "share_widened": 0.0,
+        "total": 1
+      }
+    ]
+  },
+  "april_2025_10pct": {
+    "bonds": 33,
+    "widened": 22,
+    "drivers": [
+      {
+        "input": "ret_exc",
+        "label": "last month's return over T-bills",
+        "not_widened": 9,
+        "widened": 12,
+        "share_not_widened": 0.8181818182,
+        "share_widened": 0.5454545455,
+        "total": 21
+      },
+      {
+        "input": "yield_to_maturity",
+        "label": "yield to maturity",
+        "not_widened": 6,
+        "widened": 14,
+        "share_not_widened": 0.5454545455,
+        "share_widened": 0.6363636364,
+        "total": 20
+      },
+      {
+        "input": "IdioVol3F",
+        "label": "stock's idiosyncratic volatility",
+        "not_widened": 5,
+        "widened": 9,
+        "share_not_widened": 0.4545454545,
+        "share_widened": 0.4090909091,
+        "total": 14
+      },
+      {
+        "input": "price_eom",
+        "label": "bond price",
+        "not_widened": 7,
+        "widened": 6,
+        "share_not_widened": 0.6363636364,
+        "share_widened": 0.2727272727,
+        "total": 13
+      },
+      {
+        "input": "tmt",
+        "label": "years to maturity",
+        "not_widened": 2,
+        "widened": 9,
+        "share_not_widened": 0.1818181818,
+        "share_widened": 0.4090909091,
+        "total": 11
+      },
+      {
+        "input": "Mom12m",
+        "label": "stock's 12-month momentum",
+        "not_widened": 3,
+        "widened": 6,
+        "share_not_widened": 0.2727272727,
+        "share_widened": 0.2727272727,
+        "total": 9
+      },
+      {
+        "input": "convexity",
+        "label": "convexity",
+        "not_widened": 1,
+        "widened": 2,
+        "share_not_widened": 0.0909090909,
+        "share_widened": 0.0909090909,
+        "total": 3
+      },
+      {
+        "input": "duration",
+        "label": "duration",
+        "not_widened": 0,
+        "widened": 3,
+        "share_not_widened": 0.0,
+        "share_widened": 0.1363636364,
+        "total": 3
+      },
+      {
+        "input": "NetDebtPrice",
+        "label": "net debt / market equity",
+        "not_widened": 0,
+        "widened": 2,
+        "share_not_widened": 0.0,
+        "share_widened": 0.0909090909,
+        "total": 2
+      },
+      {
+        "input": "yield_spread",
+        "label": "current spread",
+        "not_widened": 0,
+        "widened": 2,
+        "share_not_widened": 0.0,
+        "share_widened": 0.0909090909,
+        "total": 2
+      },
+      {
+        "input": "ret_texc",
+        "label": "last month's return over matched Treasuries",
+        "not_widened": 0,
+        "widened": 1,
+        "share_not_widened": 0.0,
+        "share_widened": 0.0454545455,
+        "total": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,408 @@
+{
+  "reference": "XGBoost | + Financials",
+  "ranker": {
+    "validation": [
+      {
+        "objective": "rank:pairwise",
+        "max_depth": 3,
+        "n_estimators": 240,
+        "Market": 0.34911667,
+        "+ Financials": 0.3458609878,
+        "Mean across versions": 0.3474888289
+      },
+      {
+        "objective": "rank:ndcg",
+        "max_depth": 3,
+        "n_estimators": 240,
+        "Market": 0.3459412493,
+        "+ Financials": 0.3441199378,
+        "Mean across versions": 0.3450305936
+      },
+      {
+        "objective": "rank:pairwise",
+        "max_depth": 3,
+        "n_estimators": 120,
+        "Market": 0.3402689917,
+        "+ Financials": 0.3403956873,
+        "Mean across versions": 0.3403323395
+      },
+      {
+        "objective": "rank:pairwise",
+        "max_depth": 2,
+        "n_estimators": 240,
+        "Market": 0.3410359341,
+        "+ Financials": 0.3297209451,
+        "Mean across versions": 0.3353784396
+      },
+      {
+        "objective": "rank:ndcg",
+        "max_depth": 3,
+        "n_estimators": 120,
+        "Market": 0.3300454551,
+        "+ Financials": 0.3347955112,
+        "Mean across versions": 0.3324204832
+      },
+      {
+        "objective": "rank:pairwise",
+        "max_depth": 2,
+        "n_estimators": 120,
+        "Market": 0.3322718192,
+        "+ Financials": 0.3187700735,
+        "Mean across versions": 0.3255209464
+      },
+      {
+        "objective": "rank:ndcg",
+        "max_depth": 2,
+        "n_estimators": 240,
+        "Market": 0.3300323728,
+        "+ Financials": 0.3204883281,
+        "Mean across versions": 0.3252603504
+      },
+      {
+        "objective": "rank:ndcg",
+        "max_depth": 2,
+        "n_estimators": 120,
+        "Market": 0.3253761257,
+        "+ Financials": 0.3224481378,
+        "Mean across versions": 0.3239121317
+      }
+    ],
+    "selected": {
+      "objective": "rank:pairwise",
+      "max_depth": 3,
+      "n_estimators": 240
+    },
+    "classifier_validation_score": 0.3495431758
+  },
+  "retraining": {
+    "parameters": {
+      "max_depth": 3,
+      "n_estimators": 120
+    },
+    "training_window": "all decision months from 2002-07 to t-1 (t-2 with the gap)"
+  },
+  "main": [
+    {
+      "Method": "Original XGBoost",
+      "budget": 5,
+      "selected": 833,
+      "hits": 326,
+      "precision": 0.3913565426,
+      "recall": 0.16873706
+    },
+    {
+      "Method": "Original XGBoost",
+      "budget": 10,
+      "selected": 1690,
+      "hits": 525,
+      "precision": 0.3106508876,
+      "recall": 0.2717391304
+    },
+    {
+      "Method": "Original XGBoost",
+      "budget": 20,
+      "selected": 3403,
+      "hits": 834,
+      "precision": 0.2450778725,
+      "recall": 0.4316770186
+    },
+    {
+      "Method": "Current-spread rule",
+      "budget": 5,
+      "selected": 833,
+      "hits": 291,
+      "precision": 0.3493397359,
+      "recall": 0.150621118
+    },
+    {
+      "Method": "Current-spread rule",
+      "budget": 10,
+      "selected": 1690,
+      "hits": 464,
+      "precision": 0.274556213,
+      "recall": 0.2401656315
+    },
+    {
+      "Method": "Current-spread rule",
+      "budget": 20,
+      "selected": 3403,
+      "hits": 737,
+      "precision": 0.2165736115,
+      "recall": 0.3814699793
+    },
+    {
+      "Method": "Ranking model",
+      "budget": 5,
+      "selected": 833,
+      "hits": 324,
+      "precision": 0.3889555822,
+      "recall": 0.1677018634
+    },
+    {
+      "Method": "Ranking model",
+      "budget": 10,
+      "selected": 1690,
+      "hits": 546,
+      "precision": 0.3230769231,
+      "recall": 0.2826086957
+    },
+    {
+      "Method": "Ranking model",
+      "budget": 20,
+      "selected": 3403,
+      "hits": 835,
+      "precision": 0.2453717308,
+      "recall": 0.432194617
+    },
+    {
+      "Method": "Monthly retraining",
+      "budget": 5,
+      "selected": 833,
+      "hits": 333,
+      "precision": 0.399759904,
+      "recall": 0.1723602484
+    },
+    {
+      "Method": "Monthly retraining",
+      "budget": 10,
+      "selected": 1690,
+      "hits": 539,
+      "precision": 0.3189349112,
+      "recall": 0.2789855072
+    },
+    {
+      "Method": "Monthly retraining",
+      "budget": 20,
+      "selected": 3403,
+      "hits": 855,
+      "precision": 0.251248898,
+      "recall": 0.4425465839
+    },
+    {
+      "Method": "Monthly retraining, one-month gap",
+      "budget": 5,
+      "selected": 833,
+      "hits": 330,
+      "precision": 0.3961584634,
+      "recall": 0.1708074534
+    },
+    {
+      "Method": "Monthly retraining, one-month gap",
+      "budget": 10,
+      "selected": 1690,
+      "hits": 534,
+      "precision": 0.3159763314,
+      "recall": 0.2763975155
+    },
+    {
+      "Method": "Monthly retraining, one-month gap",
+      "budget": 20,
+      "selected": 3403,
+      "hits": 862,
+      "precision": 0.2533059066,
+      "recall": 0.4461697723
+    }
+  ],
+  "versus_original_xgboost": [
+    {
+      "Method": "Ranking model",
+      "budget": 5,
+      "difference": -2.0,
+      "difference_per_month": -0.0434782609,
+      "block_95_low": -0.4565217391,
+      "block_95_high": 0.5652173913,
+      "months_higher": 17,
+      "months_equal": 13,
+      "months_lower": 16
+    },
+    {
+      "Method": "Ranking model",
+      "budget": 10,
+      "difference": 21.0,
+      "difference_per_month": 0.4565217391,
+      "block_95_low": -0.0652173913,
+      "block_95_high": 1.2608695652,
+      "months_higher": 20,
+      "months_equal": 14,
+      "months_lower": 12
+    },
+    {
+      "Method": "Ranking model",
+      "budget": 20,
+      "difference": 1.0,
+      "difference_per_month": 0.0217391304,
+      "block_95_low": -0.5869565217,
+      "block_95_high": 0.847826087,
+      "months_higher": 20,
+      "months_equal": 6,
+      "months_lower": 20
+    },
+    {
+      "Method": "Monthly retraining",
+      "budget": 5,
+      "difference": 7.0,
+      "difference_per_month": 0.152173913,
+      "block_95_low": 0.0,
+      "block_95_high": 0.4130434783,
+      "months_higher": 13,
+      "months_equal": 27,
+      "months_lower": 6
+    },
+    {
+      "Method": "Monthly retraining",
+      "budget": 10,
+      "difference": 14.0,
+      "difference_per_month": 0.3043478261,
+      "block_95_low": 0.0217391304,
+      "block_95_high": 0.6304347826,
+      "months_higher": 19,
+      "months_equal": 17,
+      "months_lower": 10
+    },
+    {
+      "Method": "Monthly retraining",
+      "budget": 20,
+      "difference": 21.0,
+      "difference_per_month": 0.4565217391,
+      "block_95_low": 0.1956521739,
+      "block_95_high": 0.9130434783,
+      "months_higher": 21,
+      "months_equal": 16,
+      "months_lower": 9
+    },
+    {
+      "Method": "Monthly retraining, one-month gap",
+      "budget": 5,
+      "difference": 4.0,
+      "difference_per_month": 0.0869565217,
+      "block_95_low": -0.0869565217,
+      "block_95_high": 0.347826087,
+      "months_higher": 10,
+      "months_equal": 28,
+      "months_lower": 8
+    },
+    {
+      "Method": "Monthly retraining, one-month gap",
+      "budget": 10,
+      "difference": 9.0,
+      "difference_per_month": 0.1956521739,
+      "block_95_low": -0.1956521739,
+      "block_95_high": 0.6086956522,
+      "months_higher": 19,
+      "months_equal": 11,
+      "months_lower": 16
+    },
+    {
+      "Method": "Monthly retraining, one-month gap",
+      "budget": 20,
+      "difference": 28.0,
+      "difference_per_month": 0.6086956522,
+      "block_95_low": 0.3260869565,
+      "block_95_high": 1.1086956522,
+      "months_higher": 21,
+      "months_equal": 14,
+      "months_lower": 11
+    }
+  ],
+  "versus_spread_rule": [
+    {
+      "Method": "Ranking model",
+      "budget": 5,
+      "difference": 33.0,
+      "difference_per_month": 0.7173913043,
+      "block_95_low": 0.0434782609,
+      "block_95_high": 1.4565217391,
+      "months_higher": 27,
+      "months_equal": 5,
+      "months_lower": 14
+    },
+    {
+      "Method": "Ranking model",
+      "budget": 10,
+      "difference": 82.0,
+      "difference_per_month": 1.7826086957,
+      "block_95_low": 0.5,
+      "block_95_high": 3.2608695652,
+      "months_higher": 26,
+      "months_equal": 7,
+      "months_lower": 13
+    },
+    {
+      "Method": "Ranking model",
+      "budget": 20,
+      "difference": 98.0,
+      "difference_per_month": 2.1304347826,
+      "block_95_low": 1.0652173913,
+      "block_95_high": 3.5434782609,
+      "months_higher": 27,
+      "months_equal": 5,
+      "months_lower": 14
+    },
+    {
+      "Method": "Monthly retraining",
+      "budget": 5,
+      "difference": 42.0,
+      "difference_per_month": 0.9130434783,
+      "block_95_low": 0.2391304348,
+      "block_95_high": 1.6739130435,
+      "months_higher": 24,
+      "months_equal": 11,
+      "months_lower": 11
+    },
+    {
+      "Method": "Monthly retraining",
+      "budget": 10,
+      "difference": 75.0,
+      "difference_per_month": 1.6304347826,
+      "block_95_low": 0.5434782609,
+      "block_95_high": 2.7173913043,
+      "months_higher": 28,
+      "months_equal": 5,
+      "months_lower": 13
+    },
+    {
+      "Method": "Monthly retraining",
+      "budget": 20,
+      "difference": 118.0,
+      "difference_per_month": 2.5652173913,
+      "block_95_low": 1.5,
+      "block_95_high": 4.0,
+      "months_higher": 29,
+      "months_equal": 4,
+      "months_lower": 13
+    },
+    {
+      "Method": "Monthly retraining, one-month gap",
+      "budget": 5,
+      "difference": 39.0,
+      "difference_per_month": 0.847826087,
+      "block_95_low": 0.0869565217,
+      "block_95_high": 1.6304347826,
+      "months_higher": 24,
+      "months_equal": 11,
+      "months_lower": 11
+    },
+    {
+      "Method": "Monthly retraining, one-month gap",
+      "budget": 10,
+      "difference": 70.0,
+      "difference_per_month": 1.5217391304,
+      "block_95_low": 0.4130434783,
+      "block_95_high": 2.652173913,
+      "months_higher": 25,
+      "months_equal": 7,
+      "months_lower": 14
+    },
+    {
+      "Method": "Monthly retraining, one-month gap",
+      "budget": 20,
+      "difference": 125.0,
+      "difference_per_month": 2.7173913043,
+      "block_95_low": 1.4782608696,
+      "block_95_high": 4.3048913043,
+      "months_higher": 29,
+      "months_equal": 4,
+      "months_lower": 13
+    }
+  ]
+}
